@@ -1,8 +1,8 @@
-# pdftoimage
+# pdftoimg
 
 **A simple Windows utility for extracting images from PDF documents.**
 
-pdftoimage is a lightweight desktop application that extracts embedded images from multi-page PDF files and saves them as individual image files.
+pdftoimg is a lightweight desktop application that extracts embedded images from multi-page PDF files and saves them as individual image files. Built with Python, PyMuPDF, Pillow and tkinterdnd2, and the help of ChatGPT.
 
 It supports drag-and-drop operation, automatic image format detection, image rotation, resizing and multiple output formats.
 
@@ -139,12 +139,12 @@ Install the required packages:
 pip install pymupdf pillow tkinterdnd2 pyinstaller
 ```
 
-Ensure `pdftoimg.ico` is in the same directory as `pdftoimage.py`.
+Ensure `pdftoimg.ico` is in the same directory as `pdftoimg.py`.
 
 Build the standalone executable:
 
 ```bash
-pyinstaller --clean --onefile --windowed --name pdftoimg --icon=pdftoimg.ico --add-data "pdftoimg.ico;." pdftoimage.py
+pyinstaller --clean --onefile --windowed --name pdftoimg --icon=pdftoimg.ico --add-data "pdftoimg.ico;." pdftoimg.py
 ```
 
 The resulting executable will be created in:
