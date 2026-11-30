@@ -1,0 +1,4 @@
+pymupdf>=2.1
+pillow>=11.0
+tkinterdnd2>=0.7
+pyinstaller>=6.11
